@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2FC | Bodegón de Carnes Selectas y Delicatessen</title>
+  <meta
+    name="description"
+    content="2FC Bodegón Gourmet. Cortes de carne de alta selección, charcutería fina, quesos madurados y delicatessen para parrillas y mesas exigentes."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="brand" aria-label="2FC Bodegón Inicio">
+        <span class="brand__monogram">2FC</span>
+        <span class="brand__sub">BODEGÓN &amp; DELICATESSEN</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#experiencia" class="nav__link">La Casa</a>
+        <a href="#catalogo" class="nav__link">Cortes &amp; Delicatessen</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="#catalogo" class="btn btn--gold-outline btn--sm">Ver Carta</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#experiencia" class="mobile-nav__link">La Casa 2FC</a>
+      <a href="#catalogo" class="mobile-nav__link">Cortes Selectos y Delicatessen</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero con imagen 2FC.jpeg de fondo -->
+    <section class="hero" id="inicio">
+      <div class="hero__bg">
+        <img src="2FC.jpeg" alt="2FC Bodegón de carnes selectas y delicatessen" class="hero__img" />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <div class="hero__copy">
+          <span class="gold-kicker">COLECCIÓN GOURMET · BODEGÓN PRIVADO</span>
+          <h1 class="hero__title">
+            Cortes de <em>alta selección</em> y delicatessen para mesas exigentes.
+          </h1>
+          <p class="hero__desc">
+            En <strong>2FC</strong> curamos cortes de marmoleo superior, charcutería artesanal, quesos madurados y acompañantes exclusivos para elevar cada parrilla o encuentro privado.
+          </p>
+          <div class="hero__cta">
+            <a href="#catalogo" class="btn btn--gold btn--lg">Explorar Cortes</a>
+            <a href="#experiencia" class="btn btn--gold-outline btn--lg">Conocer La Casa</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Editorial con carnes.jpeg -->
+    <section class="section showcase-section" id="experiencia">
+      <div class="container showcase-grid">
+        <figure class="showcase-media">
+          <img src="carnes.jpeg" alt="Cortes selectos de carne en 2FC Bodegón" loading="lazy" />
+          <figcaption>
+            <span class="gold-kicker">CURADURÍA EN FRÍO</span>
+            <strong>Marmoleo, maduración y corte preciso bajo pedido</strong>
+          </figcaption>
+        </figure>
+
+        <div class="showcase-copy">
+          <span class="gold-kicker">EXPERIENCIA 2FC</span>
+          <h2 class="section-title">El estándar de un bodegón elitista</h2>
+          <p class="section-subtitle">
+            Cada pieza es seleccionada por su terneza, infiltración de grasa y frescura, acompañada de una línea delicatessen pensada para maridar sin esfuerzo.
+          </p>
+
+          <div class="luxury-pillars">
+            <article class="luxury-pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h3>Cortes Premium &amp; Madurados</h3>
+                <p>Ribeye, Tomahawk, Punta Trasera, Lomito y New York Strip porcionados al gusto.</p>
+              </div>
+            </article>
+            <article class="luxury-pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h3>Delicatessen &amp; Charcutería</h3>
+                <p>Jamones curados, quesos de autor, aceitunas, antipastos y panes artesanales.</p>
+              </div>
+            </article>
+            <article class="luxury-pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <h3>Atención Privada</h3>
+                <p>Asesoría personalizada para parrillas ejecutivas, reuniones y mesas especiales.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo Gourmet (Solo exhibición de cortes y delicatessen) -->
+    <section class="section catalog-section" id="catalogo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="gold-kicker">CARTA DIGITAL</span>
+            <h2 class="section-title">Selección de Carnes y Delicatessen</h2>
+            <p class="section-subtitle">
+              Explora nuestros cortes de alta selección, charcutería fina y packs parrilleros disponibles en bodegón.
+            </p>
+          </div>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="search-box">
+            <input
+              type="search"
+              id="catalogSearch"
+              class="search-box__input"
+              placeholder="Buscar corte o delicatessen (ej: ribeye, tomahawk, jamón, queso, chimichurri)..."
+              aria-label="Buscar producto"
+            />
+            <button type="button" id="clearSearchBtn" class="search-box__clear" hidden>Limpiar</button>
+          </div>
+
+          <div class="category-tabs" role="tablist" aria-label="Categorías gourmet">
+            <button type="button" class="cat-tab is-active" data-category="todos" role="tab" aria-selected="true">Todos</button>
+            <button type="button" class="cat-tab" data-category="cortes" role="tab" aria-selected="false">Cortes Premium</button>
+            <button type="button" class="cat-tab" data-category="charcuteria" role="tab" aria-selected="false">Charcutería &amp; Quesos</button>
+            <button type="button" class="cat-tab" data-category="cava" role="tab" aria-selected="false">Cava &amp; Acompañantes</button>
+            <button type="button" class="cat-tab" data-category="packs" role="tab" aria-selected="false">Packs Parrilleros</button>
+          </div>
+        </div>
+
+        <div class="catalog-meta">
+          <span id="catalogResultsInfo">Mostrando selección</span>
+          <span class="catalog-meta__note">Selección curada en frío · 2FC Bodegón</span>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid"></div>
+
+        <div class="catalog-more" id="catalogMoreWrap" hidden>
+          <button type="button" class="btn btn--gold-outline" id="toggleShowAllCatalogBtn">Ver toda la carta</button>
+        </div>
+
+        <div class="catalog-empty" id="catalogEmpty" hidden>
+          <h3>No encontramos ese producto en la carta</h3>
+          <p>Prueba otra palabra o explora todas las categorías disponibles.</p>
+          <button type="button" class="btn btn--gold" id="resetFiltersBtn">Ver toda la carta</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <strong class="footer__brand">2FC · BODEGÓN &amp; DELICATESSEN</strong>
+        <p>Carnes selectas, charcutería fina y delicatessen.</p>
+      </div>
+      <div class="footer__studio">
+        <span>Propuesta digital desarrollada por <strong>Obelisco Studios</strong></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
